@@ -82,6 +82,7 @@ function countMarkdown(markdown) {
 // The total: every page that has a link in the navigation is loaded and counted.
 const totalCount = document.getElementById("totalCount");
 const allPages = Array.from(document.querySelectorAll(".navLink"))
+  .filter((link) => link.href)
   .map((link) => new URL(link.href).searchParams.get("page"))
   .filter((name, i, names) => name && names.indexOf(name) === i);
 
