@@ -84,7 +84,11 @@ const totalCount = document.getElementById("totalCount");
 const allPages = Array.from(document.querySelectorAll(".navLink"))
   .filter((link) => link.href)
   .map((link) => new URL(link.href).searchParams.get("page"))
-  .filter((name, i, names) => name && names.indexOf(name) === i);
+  .filter((name, i, names) => 
+    name && 
+    name !== "References" && 
+    names.indexOf(name) === i
+  );
 
 if (totalCount) {
   Promise.all(
