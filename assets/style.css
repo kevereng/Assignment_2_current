@@ -261,3 +261,8 @@ main img {
 #bannerShadow h1 {
     color: white;
 }
+
+#totalCount {
+  align-self: center;
+  margin: 0;
+}
