@@ -1,6 +1,6 @@
 # Assignment 3: References
 
-Engard, N. C. (2010). Practical Open Source Software for Libraries. Elsevier Ltd. <a href="https://doi.org/10.1533/9781780630434">https://doi.org/10.1533/9781780630434</a>
+CBBC. (2024). Deepfake technology: What is it, how does it work, and what can it be used for? <a href="https://www.bbc.co.uk/newsround/69009887">https://www.bbc.co.uk/newsround/69009887</a>
 </p>
 <p>
 GitHub. (2026). noScribe. <a href="https://github.com/kaixxx/noScribe">https://github.com/kaixxx/noScribe</a>
