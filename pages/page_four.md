@@ -1,17 +1,32 @@
-# Assignment 3: Page one
+# Assignment 3
 
-## What are the advantages of open source software?
+## AI Deepfake "Sextortion" Scams in Denmark
 
-For me, a major advantage of open-source software revolves around the question of ownership. Whether it is media, research software, or cloud services, many of the online products that we currently pay for follow a subscription model where access is granted to us in exchange for a monthly or annual fee. This not only means that we pay more in the long run, but we can also have our access changed or revoked at any time if the company chooses to limit access, change their services, or change how it can be accessed.
+### What is the scam?
+
+With the rapid advancements in AI, a disturbing new take on a scam that has been around for several years now has emerged. This involves using photos of a person to create deepfake sexual images and videos of them, and demanding payment in exchange for not releasing them (Foght, 2026). While deepfakes in general raise several concerns over the potentially harmful effects that they could have on society, this particular scam has already had severe consequences both inside and outside of Denmark, with one sixteen-year-old victim in the United States taking their own life (Jorgensen, 2024; Foght, 2026). While it is difficult to find individual cases of this happening (likely due to their sensitive nature), the Danish Police have confirmed that these types of cases have become more common in recent years (Foght, 2026; NSK, 2025).
 </p>
 <p>
-Open-source, on the other hand, gives you unlimited and permanent access to programs, as well as the ability to contribute by adapting them to your needs over time. Not only does access to the code remain public, but if anyone wants to make changes, they have the freedom to do so, with communities organised around specific software having the ability to essentially decide democratically what features they want to see implemented (Engard, 2010).
+
+### Who and what is involved?
+
+Firstly, regarding the victims of this form of “sextortion”, while many of them are simply regular people, a considerable number of these cases involve “public personalities”, including journalists, politicians, and social media personalities (Jorgensen, 2024; Foght, 2026). 
+In cases relating to the former two, rather than seeking direct financial gains, perpetrators are likely attempting to discredit their reputation and, in turn, undermine democratic values (European Journalists, 2024). This likely indicates that these types of attacks may not just come from individuals, but organisations with political (or other) motives.
+In the case of private citizens, while it is difficult to find data, I can imagine two types of relationships between the victims and the person(s) creating the fake images/videos. Firstly, given that most sexual assault victims know their attacker, it is not unreasonable to assume that many victims of AI-generated “sextortion” scams and attacks know who created these images, even if they cannot necessarily identify them (McGill, n.d.). This would include cases such as revenge porn that use AI imagery (The Good Lobby, 2025). However, it is important to highlight that this is speculative, as there is no large-scale, publicly available data on this subject, both inside and outside of Denmark. The second type of relationship that I can imagine is one where the victim does not know the person who created the images. In these cases, source photos are likely gathered from publicly available sites, such as public social media profiles (Foght, 2026). This raises new concerns regarding social media and making images of oneself available to anyone on the internet. This type of relationship would also likely apply to people with public personalities, like influencers and streamers.
+Regarding the technologies used, there exist several software programs (both higher-end paid ones and free options) that use source imagery or audio of a given person and, using pattern recognition software, can overlay these onto an existing video (CBBC, 2024; GAO, 2020). There have even been instances of X’s AI model, Grok, being used to create sexual deepfake content of celebrities, such as Taylor Swift (Foght, 2026). As previously alluded to, since a considerable number of images are needed to create a convincing deepfake, people with significant online presences are particularly vulnerable to these kinds of attacks.
 </p>
 <p>
-A personal example of an open-source software that I would benefit from is Gimp. As a photographer, I currently use a subscription to Photoshop to process my photos. However, since I remain at the mercy of Adobe, switching to Gimp would not only prove to be a cheaper option, but I could have a say in what sort of changes I would want to see over time, and potentially even add them myself (if I became good enough at coding).
+
+### What does AI change?
+
+While the act of using sexual images of a person to blackmail them has been a problem since the dawn of social media (and to some extent, even before), artificial intelligence has added a whole new layer of complication to this issue. While previously, one needed a way to access existing intimate images, (or considerable image doctoring/manipulation skills), AI has removed that step, allowing anyone to use seemingly normal images to produce something that can have massive consequences for those affected by it (Foght, 2026). 
 </p>
 <p>
-From a university perspective, using open-source software is often likely the best option, as it not only gives them the most amount of control over software features, but also allows students and researchers to store research data on their own servers. While this obviously requires a lot of resources, it keeps sensitive information out of the hands of larger corporations, which may lead to security breaches outside the university’s control.
+
+### How could we stop it, and what else would could change?
+
+Currently, Denmark’s penal code makes it illegal to produce or share sexual content that uses someone's likeness without their consent (Retsinformation, 2025). Furthermore, between 2025 and 2026, Denmark updated its copyright laws to give individuals the ability to limit the use of their likeness in an effort to combat harmful AI deepfakes (McConvey, 2026). However, several experts argue that the existing laws equipped victims with enough legal options against unwanted, fabricated, sexual imagery, and the real issue was with enforcement (Hugenholtz, 2025; Karttunen, 2026). While the fear of punishment may be enough of a deterrent for some, it likely won’t be as effective in places that don’t have laws against it.
+While individuals can protect themselves by limiting the amount of publicly available content that features their face (i.e., by privatising their social media accounts), this places the responsibility on the victims, rather than tackling the more fundamental issues at play.
 </p>
 
-![The beach at Skagen](./assets/images/Happy.jpg)
+![The beach at Skagen](./assets/images/Elon.jpg)
