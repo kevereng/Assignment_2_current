@@ -18,4 +18,4 @@ noScribe. (n.d.b.). FAQ. <a href="https://noscribe.de/en/docs/faq/">https://nosc
 Veritasium. (2026, February 25). The internet was weeks away from disaster and no one knew [Video]. YouTube. <a href="https://www.youtube.com/watch?v=aoag03mSuXQ">https://www.youtube.com/watch?v=aoag03mSuXQ</a>
 </p>
 
-![Jordan crying](./assets/images/jordan.jpg)
+![Diamonds](./assets/images/diamonds.jpg)

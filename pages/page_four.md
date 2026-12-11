@@ -29,4 +29,4 @@ Currently, Denmark’s penal code makes it illegal to produce or share sexual co
 While individuals can protect themselves by limiting the amount of publicly available content that features their face (i.e., by privatising their social media accounts), this places the responsibility on the victims, rather than tackling the more fundamental issues at play.
 </p>
 
-![The beach at Skagen](./assets/images/Elon.jpg)
+![Elon and Zuck](./assets/images/Elon.jpg)
