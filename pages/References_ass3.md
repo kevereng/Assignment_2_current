@@ -11,28 +11,32 @@ European Federation of Journalists. (2024). MFRR monitoring report: 756 media fr
  <a href="https://europeanjournalists.org/blog/2024/09/10/mfrr-monitoring-report-756-media-freedom-alerts-in-first-six-months-of-2024/">https://europeanjournalists.org/blog/2024/09/10/mfrr-monitoring-report-756-media-freedom-alerts-in-first-six-months-of-2024/ </a>
 </p>
 <p>
-noScribe. (n.d.a.). Free interview transcription with AI. <a href="https://noscribe.de/en/">https://noscribe.de/en/</a>
+Foght, T. (2026). Watch out: Police warn against new and brutal form of fraud.
+ <a href="https://politiken.dk/edition/news/art10722898/Police-warn-against-new-and-brutal-form-of-fraud1">https://politiken.dk/edition/news/art10722898/Police-warn-against-new-and-brutal-form-of-fraud1</a>
 </p>
 <p>
-noScribe. (n.d.b.). FAQ. <a href="https://noscribe.de/en/docs/faq/">https://noscribe.de/en/docs/faq/</a>
+​​Friedman, V. (2026). New EU Guidelines For AI Labelling. <a href="https://www.smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/">https://www.smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/</a>
 </p>
 <p>
-Veritasium. (2026, February 25). The internet was weeks away from disaster and no one knew [Video]. YouTube. <a href="https://www.youtube.com/watch?v=aoag03mSuXQ">https://www.youtube.com/watch?v=aoag03mSuXQ</a>
+GAO. (2020). Deconstructing deepfakes: How do they work and what are the risks? <a href="https://www.gao.gov/blog/deconstructing-deepfakes-how-do-they-work-and-what-are-risks">https://www.gao.gov/blog/deconstructing-deepfakes-how-do-they-work-and-what-are-risks</a>
 </p>
-GNU. (2025, May 17). Philosophy of the GNU project. <a href="https://www.gnu.org/philosophy/philosophy.html">https://www.gnu.org/philosophy/philosophy.html</a>
-</p>
-<p>
-noScribe. (n.d.a.). Free interview transcription with AI. <a href="https://noscribe.de/en/">https://noscribe.de/en/</a>
+Jorgensen, A. S. (2024). Rapport: Deep fake-porno er ny trussel mod europæiske journalister. <a href="https://journalisten.dk/rapport-deep-fake-porno-er-ny-trussel-mod-europaeiske-journalister/">https://journalisten.dk/rapport-deep-fake-porno-er-ny-trussel-mod-europaeiske-journalister/</a>
 </p>
 <p>
-noScribe. (n.d.b.). FAQ. <a href="https://noscribe.de/en/docs/faq/">https://noscribe.de/en/docs/faq/</a>
+Karttunen, S. (2026). The Danish approach to copyright and deepfakes: A model for the EU? <a href="https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/782611/EPRS_ATA(2026)782611_EN.pdf">https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/782611/EPRS_ATA(2026)782611_EN.pdf</a>
 </p>
 <p>
-Veritasium. (2026, February 25). The internet was weeks away from disaster and no one knew [Video]. YouTube. <a href="https://www.youtube.com/watch?v=aoag03mSuXQ">https://www.youtube.com/watch?v=aoag03mSuXQ</a>
-</p>GNU. (2025, May 17). Philosophy of the GNU project. <a href="https://www.gnu.org/philosophy/philosophy.html">https://www.gnu.org/philosophy/philosophy.html</a>
+McConvey, J. R. (2026). Denmark moves to give people legal control over deepfake likenesses. <a href="https://www.biometricupdate.com/202610/denmark-moves-to-give-people-legal-control-over-deepfake-likenesses">https://www.biometricupdate.com/202610/denmark-moves-to-give-people-legal-control-over-deepfake-likenesses</a>
 </p>
 <p>
-noScribe. (n.d.a.). Free interview transcription with AI. <a href="https://noscribe.de/en/">https://noscribe.de/en/</a>
+McGill. (n.d.). Sexual assault misconceptions: Common misconceptions. <a href="https://www.mcgill.ca/osvrse/survivor-support-self-care/misconceptions-vs-facts/misconceptions">https://www.mcgill.ca/osvrse/survivor-support-self-care/misconceptions-vs-facts/misconceptions</a>
+</p>
+<p>
+The Good Lobby. (2025). Denmark gives everybody the right to their own body, facial features and voice to counter Deepfakes.
+ <a href="https://thegoodlobby.eu/denmark-gives-everybody-the-right-to-their-own-body-facial-features-and-voice-to-counter-deepfakes/ ">https://thegoodlobby.eu/denmark-gives-everybody-the-right-to-their-own-body-facial-features-and-voice-to-counter-deepfakes/ </a>
+</p>
+<p>
+Retsinformation. (2025). LBK nr 1294 af 07/11/2025. <a href="https://www.retsinformation.dk/eli/accn/A20250129429 ">https://www.retsinformation.dk/eli/accn/A20250129429</a>
 </p>
 <p>
 noScribe. (n.d.b.). FAQ. <a href="https://noscribe.de/en/docs/faq/">https://noscribe.de/en/docs/faq/</a>
