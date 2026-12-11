@@ -11,22 +11,22 @@ European Federation of Journalists. (2024). MFRR monitoring report: 756 media fr
  <a href="https://europeanjournalists.org/blog/2024/09/10/mfrr-monitoring-report-756-media-freedom-alerts-in-first-six-months-of-2024/">https://europeanjournalists.org/blog/2024/09/10/mfrr-monitoring-report-756-media-freedom-alerts-in-first-six-months-of-2024/ </a>
 </p>
 <p>
-Foght, T. (2026). Watch out: Police warn against new and brutal form of fraud.
+Foght, T. (2026). Watch out: Police warn against new and brutal form of fraud. Politiken.
  <a href="https://politiken.dk/edition/news/art10722898/Police-warn-against-new-and-brutal-form-of-fraud1">https://politiken.dk/edition/news/art10722898/Police-warn-against-new-and-brutal-form-of-fraud1</a>
 </p>
 <p>
-​​Friedman, V. (2026). New EU Guidelines For AI Labelling. <a href="https://www.smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/">https://www.smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/</a>
+​​​​Friedman, V. (2026). New EU guidelines for AI labelling. Smashing Magazine. <a href="https://www.smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/">https://www.smashingmagazine.com/2026/08/eu-guidelines-ai-labelling/</a>
 </p>
 <p>
 GAO. (2020). Deconstructing deepfakes: How do they work and what are the risks? <a href="https://www.gao.gov/blog/deconstructing-deepfakes-how-do-they-work-and-what-are-risks">https://www.gao.gov/blog/deconstructing-deepfakes-how-do-they-work-and-what-are-risks</a>
 </p>
-Jorgensen, A. S. (2024). Rapport: Deep fake-porno er ny trussel mod europæiske journalister. <a href="https://journalisten.dk/rapport-deep-fake-porno-er-ny-trussel-mod-europaeiske-journalister/">https://journalisten.dk/rapport-deep-fake-porno-er-ny-trussel-mod-europaeiske-journalister/</a>
+Jorgensen, A. S. (2024). Rapport: Deep fake-porno er ny trussel mod europæiske journalister. Journalisten. <a href="https://journalisten.dk/rapport-deep-fake-porno-er-ny-trussel-mod-europaeiske-journalister/">https://journalisten.dk/rapport-deep-fake-porno-er-ny-trussel-mod-europaeiske-journalister/</a>
 </p>
 <p>
-Karttunen, S. (2026). The Danish approach to copyright and deepfakes: A model for the EU? <a href="https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/782611/EPRS_ATA(2026)782611_EN.pdf">https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/782611/EPRS_ATA(2026)782611_EN.pdf</a>
+Karttunen, S. (2026). The Danish approach to copyright and deepfakes: A model for the EU? European Parliament. <a href="https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/782611/EPRS_ATA(2026)782611_EN.pdf">https://www.europarl.europa.eu/RegData/etudes/ATAG/2026/782611/EPRS_ATA(2026)782611_EN.pdf</a>
 </p>
 <p>
-McConvey, J. R. (2026). Denmark moves to give people legal control over deepfake likenesses. <a href="https://www.biometricupdate.com/202610/denmark-moves-to-give-people-legal-control-over-deepfake-likenesses">https://www.biometricupdate.com/202610/denmark-moves-to-give-people-legal-control-over-deepfake-likenesses</a>
+McConvey, J. R. (2026). Denmark moves to give people legal control over deepfake likenesses. Biometric Update. <a href="https://www.biometricupdate.com/202610/denmark-moves-to-give-people-legal-control-over-deepfake-likenesses">https://www.biometricupdate.com/202610/denmark-moves-to-give-people-legal-control-over-deepfake-likenesses</a>
 </p>
 <p>
 McGill. (n.d.). Sexual assault misconceptions: Common misconceptions. <a href="https://www.mcgill.ca/osvrse/survivor-support-self-care/misconceptions-vs-facts/misconceptions">https://www.mcgill.ca/osvrse/survivor-support-self-care/misconceptions-vs-facts/misconceptions</a>
