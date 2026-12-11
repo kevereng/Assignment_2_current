@@ -32,6 +32,9 @@ McConvey, J. R. (2026). Denmark moves to give people legal control over deepfake
 McGill. (n.d.). Sexual assault misconceptions: Common misconceptions. <a href="https://www.mcgill.ca/osvrse/survivor-support-self-care/misconceptions-vs-facts/misconceptions">https://www.mcgill.ca/osvrse/survivor-support-self-care/misconceptions-vs-facts/misconceptions</a>
 </p>
 <p>
+Politi DK. (2025). Årsrapport om digitale seksualforbrydelser 2025. <a href="https://politi.dk/-/media/mediefiler/landsdaekkende-dokumenter/aktuelt/statistik-og-udgivelser/digitale-seksualforbrydelser/aarsrapport-om-digitale-seksualforbrydelser-2025.pdf">https://politi.dk/-/media/mediefiler/landsdaekkende-dokumenter/aktuelt/statistik-og-udgivelser/digitale-seksualforbrydelser/aarsrapport-om-digitale-seksualforbrydelser-2025.pdf</a>
+</p>
+<p>
 The Good Lobby. (2025). Denmark gives everybody the right to their own body, facial features and voice to counter Deepfakes.
  <a href="https://thegoodlobby.eu/denmark-gives-everybody-the-right-to-their-own-body-facial-features-and-voice-to-counter-deepfakes/ ">https://thegoodlobby.eu/denmark-gives-everybody-the-right-to-their-own-body-facial-features-and-voice-to-counter-deepfakes/ </a>
 </p>
@@ -39,10 +42,7 @@ The Good Lobby. (2025). Denmark gives everybody the right to their own body, fac
 Retsinformation. (2025). LBK nr 1294 af 07/11/2025. <a href="https://www.retsinformation.dk/eli/accn/A20250129429 ">https://www.retsinformation.dk/eli/accn/A20250129429</a>
 </p>
 <p>
-Politi DK. (2025). Årsrapport om digitale seksualforbrydelser 2025. <a href="https://politi.dk/-/media/mediefiler/landsdaekkende-dokumenter/aktuelt/statistik-og-udgivelser/digitale-seksualforbrydelser/aarsrapport-om-digitale-seksualforbrydelser-2025.pdf">https://politi.dk/-/media/mediefiler/landsdaekkende-dokumenter/aktuelt/statistik-og-udgivelser/digitale-seksualforbrydelser/aarsrapport-om-digitale-seksualforbrydelser-2025.pdf</a>
-</p>
-<p>
-Veritasium. (2026, February 25). The internet was weeks away from disaster and no one knew [Video]. YouTube. <a href="https://www.youtube.com/watch?v=aoag03mSuXQ">https://www.youtube.com/watch?v=aoag03mSuXQ</a>
+European Commission. (2026, b.). Transparency obligations under article 50 of the AI act. <a href="https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act">https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act</a>
 </p>
 
 ![Diamonds](./assets/images/diamonds.jpg)
