@@ -12,7 +12,7 @@ NoScribe was developed by Kai Dröge, a German sociologist, in order to transcri
 
 ### Week 41 checks:
 
-1. NoScribe is licensed under the GNU General Public License, meaning that it is free “to run [...] to study and change [...] to redistribute [...] and to distribute modified versions” (GitHub, 2026) (GNU, 2025).
+1. NoScribe is licensed under the GNU General Public License, meaning that it is free “to run [...] to study and change [...] to redistribute [...] and to distribute modified versions” (kaixxx, 2026) (GNU, 2025).
 2. The last change was committed on November 9, 2026.
 3. It has twenty contributors.
 4. It seems to be run by volunteers, but users have the option to contribute through a Ko-fi link on the program’s website.
