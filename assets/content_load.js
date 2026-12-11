@@ -93,6 +93,7 @@ const allPages = Array.from(document.querySelectorAll(".navLink"))
   .filter((name, i, names) => 
     name && 
     name !== "References" && 
+    name !== "References_ass3"
     names.indexOf(name) === i
   );
 
