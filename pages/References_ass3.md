@@ -3,7 +3,7 @@
 CBBC. (2024). *Deepfake technology: What is it, how does it work, and what can it be used for?* <a href="https://www.bbc.co.uk/newsround/69009887">https://www.bbc.co.uk/newsround/69009887</a>
 </p>
 <p>
-European Commission. (2026). Code of Practice on Transparency of AI-generated Content. <a href="https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content">https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content
+European Commission. (2026). *gCode of Practice on Transparency of AI-generated Content.* <a href="https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content">https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content
 </a>
 </p>
 <p>
