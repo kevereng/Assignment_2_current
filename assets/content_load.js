@@ -32,8 +32,13 @@ fetch(file)
       heading.remove();
     }
 
-    charCount.textContent = countCharacters(withoutReferences(content)) + " characters on this page (references not counted)";
-  })
+    if (pageName === "References" || pageName === "References_ass3") {
+  charCount.style.display = "none";
+} else {
+  charCount.textContent =
+    countCharacters(withoutReferences(content)) +
+    " characters on this page (references not counted)";
+}
   .catch((error) => {
     content.textContent = "Could not load " + file + ": " + error.message;
   });
